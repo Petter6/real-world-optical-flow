@@ -22,7 +22,17 @@ All datasets are provided in **KITTI format**. To easily test different models, 
 
    Replace `raft` with your model of choice and `things` with your checkpoint.
 
-## Licensing & Citations
+## Citation
+```
+@article{reijalt2026real,
+  title={On the Real-World Generalisability of Optical Flow Models},
+  author={Reijalt, Petter and Gielisse, Sander and Karlsson, Rickard and van Gemert, Jan},
+  journal={arXiv preprint arXiv:2607.10470},
+  year={2026}
+}
+```
+
+## Licensing
 
 ### Slow Flow
 
